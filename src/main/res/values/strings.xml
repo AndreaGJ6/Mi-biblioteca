@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mi Biblioteca</string>
+
+    <!-- Títulos de pantalla -->
+    <string name="titulo_biblioteca">Mi biblioteca</string>
+    <string name="titulo_buscar">Buscar en Open Library</string>
+    <string name="titulo_detalle">Detalle del libro</string>
+    <string name="titulo_nuevo">Nuevo libro</string>
+    <string name="titulo_editar">Editar libro</string>
+    <string name="titulo_sync">Sincronización</string>
+
+    <!-- Estados de lectura -->
+    <string name="estado_por_leer">Por leer</string>
+    <string name="estado_leyendo">Leyendo</string>
+    <string name="estado_leido">Leído</string>
+
+    <!-- Biblioteca -->
+    <string name="filtro_todos">Todos</string>
+    <string name="filtro_con_conteo">%1$s (%2$d)</string>
+    <plurals name="libros_total">
+        <item quantity="one">%d libro</item>
+        <item quantity="other">%d libros</item>
+    </plurals>
+    <string name="cargando_biblioteca">Cargando tu biblioteca…</string>
+    <string name="biblioteca_vacia_titulo">Tu biblioteca está vacía</string>
+    <string name="biblioteca_vacia_mensaje">Busca libros en Open Library o agrega uno manualmente con el botón «Agregar».</string>
+    <string name="filtro_vacio_titulo">No hay libros en «%1$s»</string>
+    <string name="filtro_vacio_mensaje">Cambia el filtro o actualiza el estado de tus libros.</string>
+    <string name="libro_eliminado">«%1$s» eliminado</string>
+    <string name="libro_eliminado_corto">Libro eliminado</string>
+    <string name="autor_desconocido">Autor desconocido</string>
+    <string name="sync_pendiente">Pendiente de sincronizar</string>
+    <string name="sync_ok">Sincronizado con el servidor</string>
+
+    <!-- Búsqueda -->
+    <string name="hint_buscar">Título, autor o ISBN</string>
+    <string name="ayuda_buscar">Los resultados se guardan para consultarlos sin conexión</string>
+    <string name="buscar_inicio_titulo">Encuentra tu próximo libro</string>
+    <string name="buscar_inicio_mensaje">Escribe un título, autor o ISBN y presiona buscar.</string>
+    <string name="buscando">Buscando «%1$s»…</string>
+    <string name="sin_resultados_titulo">Sin resultados</string>
+    <string name="sin_resultados_mensaje">No se encontraron libros para «%1$s». Prueba con otras palabras.</string>
+    <string name="resultados_mostrando">%1$d de %2$d resultados</string>
+    <string name="banner_cache">%1$s. Mostrando resultados guardados %2$s.</string>
+    <string name="error_busqueda_corta">Escribe al menos %1$d caracteres</string>
+    <string name="en_tu_biblioteca">✓ En tu biblioteca</string>
+    <string name="paginas_formato">%1$d págs.</string>
+
+    <!-- Detalle -->
+    <string name="seccion_mi_lectura">Mi lectura</string>
+    <string name="seccion_descripcion">Descripción</string>
+    <string name="seccion_temas">Temas</string>
+    <string name="cargando_descripcion">Descargando descripción de Open Library…</string>
+    <string name="sin_descripcion">Open Library no tiene descripción para este libro.</string>
+    <string name="error_descripcion">No se pudo cargar la descripción (%1$s).</string>
+    <string name="sin_resena">Aún no escribes una reseña.</string>
+    <string name="publicado_en">Publicado en %1$d</string>
+    <string name="origen_api">Open Library</string>
+    <string name="origen_manual">Captura manual</string>
+    <string name="agregado_biblioteca">Agregado a tu biblioteca</string>
+    <string name="confirmar_eliminar_titulo">¿Eliminar libro?</string>
+    <string name="confirmar_eliminar_mensaje">«%1$s» se eliminará de tu biblioteca. Si ya estaba sincronizado, también se borrará del servidor en la próxima sincronización.</string>
+
+    <!-- Formulario -->
+    <string name="campo_titulo">Título *</string>
+    <string name="campo_autor">Autor</string>
+    <string name="campo_anio">Año</string>
+    <string name="campo_paginas">Páginas</string>
+    <string name="campo_estado">Estado de lectura</string>
+    <string name="campo_calificacion">Calificación</string>
+    <string name="campo_resena">Reseña personal</string>
+    <string name="guardando">Guardando…</string>
+    <string name="libro_guardado">Libro guardado</string>
+    <string name="validacion_obligatorio">Este campo es obligatorio</string>
+    <string name="validacion_largo">Máximo %1$d caracteres</string>
+    <string name="validacion_anio">Escribe un año entre 1 y %1$d</string>
+    <string name="validacion_paginas">Escribe un número entre 1 y %1$d</string>
+    <string name="descartar_titulo">¿Descartar cambios?</string>
+    <string name="descartar_mensaje">Los cambios que hiciste no se han guardado.</string>
+
+    <!-- Sincronización -->
+    <string name="seccion_estado_local">Estado de la base local</string>
+    <string name="seccion_registro">Registro de peticiones HTTP</string>
+    <string name="etiqueta_pendientes">Por subir</string>
+    <string name="etiqueta_por_eliminar">Por eliminar</string>
+    <string name="etiqueta_sincronizados">Sincronizados</string>
+    <string name="ultima_sync">Última sincronización: %1$s</string>
+    <string name="ultima_sync_nunca">Aún no se ha sincronizado</string>
+    <string name="campo_url">URL del servidor</string>
+    <string name="ayuda_url">Emulador: http://10.0.2.2:3000/ · ver README (json-server)</string>
+    <string name="error_url">Escribe una URL válida que empiece con http:// o https://</string>
+    <string name="accion_subir">Subir cambios (POST / PUT / DELETE)</string>
+    <string name="accion_subir_con_conteo">Subir %1$d cambios (POST / PUT / DELETE)</string>
+    <string name="accion_restaurar">Restaurar desde el servidor (GET)</string>
+    <string name="registro_vacio">Aquí aparecerá cada petición enviada al servidor.</string>
+    <string name="registro_sin_cambios">No había cambios pendientes por subir.</string>
+    <string name="sin_respuesta">sin respuesta</string>
+    <string name="sync_interrumpida">Sincronización interrumpida: %1$s</string>
+    <string name="sync_resumen">Sincronización terminada: %1$d correctas, %2$d con error</string>
+    <string name="restaurar_resumen">Restauración: %1$d nuevos, %2$d actualizados, %3$d sin cambios</string>
+
+    <!-- Acciones -->
+    <string name="accion_agregar">Agregar</string>
+    <string name="accion_agregar_biblioteca">Agregar a mi biblioteca</string>
+    <string name="accion_buscar">Buscar</string>
+    <string name="accion_buscar_libros">Buscar libros</string>
+    <string name="accion_editar">Editar</string>
+    <string name="accion_eliminar">Eliminar</string>
+    <string name="accion_cancelar">Cancelar</string>
+    <string name="accion_guardar">Guardar</string>
+    <string name="accion_deshacer">Deshacer</string>
+    <string name="accion_reintentar">Reintentar</string>
+    <string name="accion_borrar_historial">Borrar</string>
+    <string name="accion_descartar">Descartar</string>
+    <string name="accion_seguir_editando">Seguir editando</string>
+
+    <!-- Errores (títulos y mensajes) -->
+    <string name="error_sin_conexion_titulo">Sin conexión</string>
+    <string name="error_sin_conexion">No se pudo conectar con el servidor. Revisa tu conexión a Internet o que el servidor esté encendido.</string>
+    <string name="error_timeout_titulo">Tiempo de espera agotado</string>
+    <string name="error_timeout">El servidor tardó demasiado en responder. Intenta de nuevo.</string>
+    <string name="error_http_titulo">Error del servidor</string>
+    <string name="error_http">El servidor respondió con un error (HTTP %1$d).</string>
+    <string name="error_no_encontrado_titulo">No encontrado</string>
+    <string name="error_no_encontrado">El recurso solicitado no existe (HTTP 404).</string>
+    <string name="error_respuesta_invalida_titulo">Respuesta inválida</string>
+    <string name="error_respuesta_invalida">El servidor envió datos que no se pudieron leer.</string>
+    <string name="error_bd_titulo">Error de base de datos</string>
+    <string name="error_bd">No se pudo leer o guardar la información en el dispositivo.</string>
+    <string name="error_duplicado_titulo">Ya existe</string>
+    <string name="error_duplicado">Este libro ya está en tu biblioteca.</string>
+    <string name="error_desconocido_titulo">Algo salió mal</string>
+    <string name="error_desconocido">Ocurrió un error inesperado. Intenta de nuevo.</string>
+</resources>

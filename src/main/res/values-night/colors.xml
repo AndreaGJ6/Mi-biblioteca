@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta Material 3 (tema oscuro). Mismos nombres que values/colors.xml. -->
+<resources>
+    <color name="md_primary">#FFB693</color>
+    <color name="md_on_primary">#552000</color>
+    <color name="md_primary_container">#723517</color>
+    <color name="md_on_primary_container">#FFDBCC</color>
+
+    <color name="md_secondary">#E7BEAD</color>
+    <color name="md_on_secondary">#442A1F</color>
+    <color name="md_secondary_container">#5D4034</color>
+    <color name="md_on_secondary_container">#FFDBCC</color>
+
+    <color name="md_tertiary">#C8CA94</color>
+    <color name="md_on_tertiary">#30320A</color>
+    <color name="md_tertiary_container">#47491F</color>
+    <color name="md_on_tertiary_container">#E5E6AF</color>
+
+    <color name="md_error">#FFB4AB</color>
+    <color name="md_on_error">#690005</color>
+    <color name="md_error_container">#93000A</color>
+    <color name="md_on_error_container">#FFDAD6</color>
+
+    <color name="md_background">#1A110D</color>
+    <color name="md_on_background">#F0DFD8</color>
+    <color name="md_surface">#1A110D</color>
+    <color name="md_on_surface">#F0DFD8</color>
+    <color name="md_surface_variant">#52443D</color>
+    <color name="md_on_surface_variant">#D7C2B9</color>
+    <color name="md_outline">#A08D85</color>
+    <color name="md_outline_variant">#52443D</color>
+
+    <color name="md_surface_container_lowest">#140C08</color>
+    <color name="md_surface_container_low">#231A15</color>
+    <color name="md_surface_container">#271E19</color>
+    <color name="md_surface_container_high">#322823</color>
+    <color name="md_surface_container_highest">#3D322D</color>
+    <color name="md_surface_dim">#1A110D</color>
+    <color name="md_surface_bright">#423732</color>
+
+    <color name="estado_por_leer_fondo">#2A4777</color>
+    <color name="estado_por_leer_texto">#D6E3FF</color>
+    <color name="estado_leyendo_fondo">#5C4300</color>
+    <color name="estado_leyendo_texto">#FFDEA6</color>
+    <color name="estado_leido_fondo">#2C5020</color>
+    <color name="estado_leido_texto">#C5EFB0</color>
+
+    <color name="sync_pendiente">#FFB951</color>
+    <color name="sync_ok">#8BD68E</color>
+</resources>

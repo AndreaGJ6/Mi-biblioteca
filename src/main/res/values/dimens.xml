@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Escala de espaciado consistente (múltiplos de 4dp). -->
+<resources>
+    <dimen name="espacio_xs">4dp</dimen>
+    <dimen name="espacio_s">8dp</dimen>
+    <dimen name="espacio_m">16dp</dimen>
+    <dimen name="espacio_l">24dp</dimen>
+    <dimen name="espacio_xl">32dp</dimen>
+
+    <dimen name="portada_lista_ancho">64dp</dimen>
+    <dimen name="portada_lista_alto">96dp</dimen>
+    <dimen name="portada_detalle_ancho">140dp</dimen>
+    <dimen name="portada_detalle_alto">210dp</dimen>
+    <dimen name="icono_estado">72dp</dimen>
+    <dimen name="radio_esquina">12dp</dimen>
+    <dimen name="ancho_max_contenido">640dp</dimen>
+    <dimen name="espacio_fab">88dp</dimen>
+</resources>

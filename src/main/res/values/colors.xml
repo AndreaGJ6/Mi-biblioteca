@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta Material 3 (tema claro). Tono base: café "cuero de libro". -->
+<resources>
+    <color name="md_primary">#8F4C2B</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#FFDBCC</color>
+    <color name="md_on_primary_container">#351000</color>
+
+    <color name="md_secondary">#77574A</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#FFDBCC</color>
+    <color name="md_on_secondary_container">#2C160B</color>
+
+    <color name="md_tertiary">#5F6135</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_tertiary_container">#E5E6AF</color>
+    <color name="md_on_tertiary_container">#1C1D00</color>
+
+    <color name="md_error">#BA1A1A</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_error_container">#FFDAD6</color>
+    <color name="md_on_error_container">#410002</color>
+
+    <color name="md_background">#FFF8F6</color>
+    <color name="md_on_background">#231A15</color>
+    <color name="md_surface">#FFF8F6</color>
+    <color name="md_on_surface">#231A15</color>
+    <color name="md_surface_variant">#F4DED5</color>
+    <color name="md_on_surface_variant">#52443D</color>
+    <color name="md_outline">#85736C</color>
+    <color name="md_outline_variant">#D7C2B9</color>
+
+    <color name="md_surface_container_lowest">#FFFFFF</color>
+    <color name="md_surface_container_low">#FFF1EC</color>
+    <color name="md_surface_container">#FCEAE3</color>
+    <color name="md_surface_container_high">#F6E5DD</color>
+    <color name="md_surface_container_highest">#F0DFD8</color>
+    <color name="md_surface_dim">#E8D6CF</color>
+    <color name="md_surface_bright">#FFF8F6</color>
+
+    <!-- Etiquetas de estado de lectura (fondo / texto) -->
+    <color name="estado_por_leer_fondo">#D6E3FF</color>
+    <color name="estado_por_leer_texto">#001B3E</color>
+    <color name="estado_leyendo_fondo">#FFDEA6</color>
+    <color name="estado_leyendo_texto">#271900</color>
+    <color name="estado_leido_fondo">#C5EFB0</color>
+    <color name="estado_leido_texto">#072100</color>
+
+    <!-- Indicadores de sincronización -->
+    <color name="sync_pendiente">#B26A00</color>
+    <color name="sync_ok">#2E7D32</color>
+
+    <color name="ic_launcher_background">#8F4C2B</color>
+</resources>
