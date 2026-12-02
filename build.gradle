@@ -1,0 +1,4 @@
+// Archivo de build de nivel superior: solo declara los plugins que usan los módulos.
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}
